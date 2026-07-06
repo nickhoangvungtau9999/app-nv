@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+.env.local
+
+# Database (contains real employee/CCTV data — never commit)
+db/casino.db
+db/casino.db-shm
+db/casino.db-wal
+db/casino.db.backup_*
+
+# Uploaded / seed data files (real employee data — never commit)
+uploads/*
+seed-files/*.xlsx
+
+# Staff photos (personal data)
+photos/*
+!photos/README.txt
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Claude Code session files
+.claude/
